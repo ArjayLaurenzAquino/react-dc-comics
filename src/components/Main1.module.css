@@ -1,0 +1,17 @@
+main {
+    background-color: black;
+}
+
+.contents {
+    padding: 3rem;
+    color: white;
+}
+
+.boxed {
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.dflex {
+    display: flex;
+}

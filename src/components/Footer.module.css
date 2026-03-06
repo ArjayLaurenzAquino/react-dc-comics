@@ -1,0 +1,84 @@
+footer {
+    background-image: url(/dc-logo-bg.png), url(/footer-bg.jpg);
+    background-repeat: no-repeat;
+    background-position-x: 75%;
+    background-size: auto, cover;
+
+}
+
+.boxed {
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.dflex {
+    display: flex;
+}
+
+li img {
+    height: 50px;
+    padding-right: 1rem;
+}
+
+.foot01 {
+    background-color: rgb(20, 129, 255);
+    color: white;
+
+}
+
+.li01 {
+    display: flex;
+    align-items: center;
+}
+
+.footlist01 {
+    padding: 2rem;
+    justify-content: space-around;
+}
+
+li h3 {
+    padding: 1rem 0 1rem 0;
+}
+
+.foot02 {
+    height: 400px;
+    width: calc(100% / 3);
+    color: white;
+    padding: 3rem 0 3rem 0;
+    flex-flow: column wrap;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.foot03 {
+
+    color: rgb(20, 129, 255);
+    background-color: rgb(59, 66, 73);
+}
+
+.foot031 {
+    padding: 2rem 0 2rem;
+    justify-content: space-between;
+}
+
+.foot032 {
+    align-items: center;
+    gap: 10px;
+}
+
+.btnsu {
+    color: white;
+    background-color: rgb(59, 66, 73);
+    padding: 0.5rem;
+    border: solid;
+
+    border-color: rgb(20, 129, 255);
+}
+
+.foot02 li {
+    color: rgb(137, 145, 151);
+}
+
+.foot02 h3 {
+    color: white;
+}

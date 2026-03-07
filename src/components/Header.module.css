@@ -14,7 +14,7 @@ nav ul li {
     height: 150px;
 }
 
-li a {
+nav li a {
     color: black;
     font-weight: bold;
     text-decoration: none;
@@ -23,16 +23,23 @@ li a {
     align-items: center;
 }
 
-li a:hover {
+
+.active,
+nav li a:hover {
     color: blue;
+    text-decoration: none;
     border-bottom-style: solid;
     border-color: blue;
     border-width: 0.25rem;
 }
 
+
+
+
+
 .boxed {
     margin: 0 auto;
-    max-width: 1200px;
+    max-width: 1500px;
 }
 
 .dflex {

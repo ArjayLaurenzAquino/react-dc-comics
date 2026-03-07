@@ -8,27 +8,27 @@ footer {
 
 .boxed {
     margin: 0 auto;
-    max-width: 1200px;
+    max-width: 1500px;
 }
 
 .dflex {
     display: flex;
 }
 
-li img {
+.li01 img {
     height: 50px;
     padding-right: 1rem;
 }
 
 .foot01 {
     background-color: rgb(20, 129, 255);
-    color: white;
-
 }
 
-.li01 {
+.li01 a {
     display: flex;
     align-items: center;
+    color: white;
+    text-decoration: none;
 }
 
 .footlist01 {
@@ -36,9 +36,7 @@ li img {
     justify-content: space-around;
 }
 
-li h3 {
-    padding: 1rem 0 1rem 0;
-}
+
 
 .foot02 {
     height: 400px;
@@ -46,8 +44,19 @@ li h3 {
     color: white;
     padding: 3rem 0 3rem 0;
     flex-flow: column wrap;
-    justify-content: flex-start;
     gap: 30px;
+}
+
+.li02 a {
+    display: flex;
+    align-items: center;
+    color: rgb(137, 145, 151);
+    text-decoration: none;
+
+}
+
+.column h3 {
+    padding: 1rem 0 1rem 0;
 }
 
 .foot03 {
@@ -75,9 +84,7 @@ li h3 {
     border-color: rgb(20, 129, 255);
 }
 
-.foot02 li {
-    color: rgb(137, 145, 151);
-}
+
 
 .foot02 h3 {
     color: white;

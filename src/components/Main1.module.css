@@ -1,17 +1,38 @@
 main {
-    background-color: black;
+    background-image: url(./jumbotron.jpg);
+    background-position: top;
 }
 
 .contents {
-    padding: 3rem;
+    padding-top: 400px;
     color: white;
 }
 
 .boxed {
     margin: 0 auto;
-    max-width: 1200px;
+    max-width: 1500px;
 }
 
 .dflex {
     display: flex;
+    flex-wrap: wrap;
+
+}
+
+.comicBox {
+    width: calc((100% - 50px) / 6);
+    padding: 30px;
+    height: 400px;
+}
+
+.comicBox img {
+    width: 100%;
+}
+
+.bgc {
+    background-color: black;
+}
+
+.columns {
+    padding: 5rem 0 5rem 0;
 }

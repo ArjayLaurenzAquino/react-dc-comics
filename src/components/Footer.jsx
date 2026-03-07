@@ -3,69 +3,114 @@ import styles from "./Footer.module.css"
 
 
 function Footer() {
+    const firstFooter = [
+        {
+            id: 1,
+            name: "DIGITAL COMICS",
+            icon: "/buy-comics-digital-comics.png",
+            altn: "digital comics",
+            href: "#"
+        },
+        {
+            id: 2,
+            name: "DC MERCHANDISE",
+            icon: "/buy-comics-merchandise.png",
+            altn: "merchandise",
+            href: "#"
+        },
+        {
+            id: 3,
+            name: "SUBSCRIPTION",
+            icon: "/buy-comics-subscriptions.png",
+            altn: "subscriptions",
+            href: "#"
+        },
+        {
+            id: 4,
+            name: "COMIC SHOP LOCATOR",
+            icon: "/buy-comics-shop-locator.png",
+            altn: "shop locator",
+            href: "#"
+        },
+        {
+            id: 5,
+            name: "DC POWER VISA",
+            icon: "/buy-dc-power-visa.svg",
+            altn: "dc power visa",
+            href: "#"
+        }
+    ]
+    const secondFooter = [
+        {
+            title: "DC COMICS",
+            links: [
+                { id: 11, name: "Character", href: "#" },
+                { id: 12, name: "Comics", href: "#" },
+                { id: 13, name: "Movies", href: "#" },
+                { id: 14, name: "TV", href: "#" },
+                { id: 15, name: "Games", href: "#" },
+                { id: 16, name: "Videos", href: "#" },
+                { id: 17, name: "News", href: "#" }
+            ]
+        },
+        {
+            title: "SHOP",
+            links: [
+                { id: 18, name: "Shop", href: "#" },
+                { id: 19, name: "Shop DC Collectibles", href: "#" },
+            ]
+        },
+        {
+            title: "DC",
+            links: [
+                { id: 20, name: "Terms Of Use", href: "#" },
+                { id: 21, name: "Privacy policy (New)", href: "#" },
+                { id: 22, name: "Ad Choices", href: "#" },
+                { id: 23, name: "Advertising", href: "#" },
+                { id: 24, name: "Jobs", href: "#" },
+                { id: 25, name: "Subscriptions", href: "#" },
+                { id: 26, name: "Talent Workshop", href: "#" },
+                { id: 27, name: "CPSC Certificates", href: "#" },
+                { id: 28, name: "Ratings", href: "#" },
+                { id: 29, name: "Shop Help", href: "#" },
+                { id: 30, name: "Contact Us", href: "#" }
+            ]
+        },
+        {
+            title: "SITES",
+            links: [
+                { id: 31, name: "DC", href: "#" },
+                { id: 32, name: "MAD Magazine", href: "#" },
+                { id: 33, name: "DC Kids", href: "#" },
+                { id: 34, name: "DC Universe", href: "#" },
+                { id: 35, name: "DC Power Visa", href: "#" }
+            ]
+        }
+    ]
 
     return (
         <footer>
 
             <div className={styles.foot01}>
                 <ul className={`${styles.dflex} ${styles.boxed} ${styles.footlist01}`}>
-                    <li className={styles.li01}>
-                        <img src="/buy-comics-digital-comics.png" alt="digital comics" />DIGITAL COMICS
-                    </li>
-                    <li className={styles.li01}><img src="/buy-comics-merchandise.png" alt="digital comics" />DC MERCHANDISE</li>
-                    <li className={styles.li01}><img src="/buy-comics-subscriptions.png" alt="digital comics" />SUBSCRIPTION</li>
-                    <li className={styles.li01}><img src="/buy-comics-shop-locator.png" alt="digital comics" />COMIC SHOP LOCATOR</li>
-                    <li className={styles.li01}><img src="/buy-dc-power-visa.svg" alt="digital comics" />DC POWER VISA</li>
+                    {firstFooter.map(link => {
+                        return <li className={styles.li01}><a href={link.href}><img src={link.icon} alt={link.altn} />{link.name}</a></li>
+
+                    })}
                 </ul>
             </div>
             <div className={styles.boxed}>
                 <div className={`${styles.dflex} ${styles.foot02}`}>
-                    <ul>
-                        <li>
-                            <h3>DC COMICS</h3>
-                        </li>
-                        <li>Characters</li>
-                        <li>Comics</li>
-                        <li>Movies</li>
-                        <li>TV</li>
-                        <li>Games</li>
-                        <li>Videos</li>
-                        <li>News</li>
-                    </ul>
-                    <ul>
-                        <li>
-                            <h3>SHOP</h3>
-                        </li>
-                        <li>Shop DC</li>
-                        <li>Shop DC Collectibles</li>
-                    </ul>
-                    <ul>
-                        <li>
-                            <h3>DC</h3>
-                        </li>
-                        <li>Terms Of Use</li>
-                        <li>Privacy policy (New)</li>
-                        <li>Ad Choices</li>
-                        <li>Advertising</li>
-                        <li>Jobs</li>
-                        <li>Subscribtions</li>
-                        <li>Talent Workshop</li>
-                        <li>CPSC Certificates</li>
-                        <li>Ratings</li>
-                        <li>Shop Help</li>
-                        <li>Contact Us</li>
-                    </ul>
-                    <ul>
-                        <li>
-                            <h3>SITES</h3>
-                        </li>
-                        <li>DC</li>
-                        <li>MAD Magazine</li>
-                        <li>DC Kids</li>
-                        <li>DC Universe</li>
-                        <li>DC Power Visa</li>
-                    </ul>
-
+                    {secondFooter.map(category => {
+                        return <div className={styles.column}>
+                            <h3>{category.title}</h3>
+                            <ul>
+                                {category.links.map(link => {
+                                    return <li className={styles.li02} key={link.id}><a href={link.href}>{link.name}</a></li>
+                                })}
+                            </ul>
+                        </div>
+                    })}
                 </div>
             </div>
             <div className={styles.foot03}>

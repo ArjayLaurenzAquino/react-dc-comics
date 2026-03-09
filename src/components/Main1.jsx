@@ -10,9 +10,12 @@ function Main1() {
                     <div className={`$ ${styles.boxed}`}>
                         <ul className={`${styles.dflex} ${styles.columns}`}>
                             {comics.map(comic => {
+
+                                let imgsize = comic.img_size_standard ? "" : styles.imgSize
                                 return <li className={`${styles.comicBox}`}>
                                     <div>
-                                        <img src={comic.thumb} alt="" />
+
+                                        <img className={imgsize} src={comic.thumb} alt="" />
                                         <h4>{comic.title}</h4>
                                     </div>
                                 </li>

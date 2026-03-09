@@ -1,0 +1,11 @@
+a {
+    display: flex;
+    align-items: center;
+    color: rgb(137, 145, 151);
+    text-decoration: none;
+
+}
+
+div h3 {
+    padding: 1rem 0 1rem 0;
+}

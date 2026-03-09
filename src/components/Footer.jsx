@@ -1,6 +1,11 @@
 import styles from "./Footer.module.css"
 import firstFooter from "../object/footLinks1"
 import secondFooter from "../object/footLinks2"
+import FooterList01 from "./FooterList01"
+import FooterList02 from "./FooterList02"
+
+
+
 
 function Footer() {
 
@@ -12,23 +17,21 @@ function Footer() {
             <div className={styles.foot01}>
                 <ul className={`${styles.dflex} ${styles.boxed} ${styles.footlist01}`}>
                     {firstFooter.map(link => {
-                        return <li className={styles.li01}><a href={link.href}><img src={link.icon} alt={link.altn} />{link.name}</a></li>
+
+                        return <FooterList01 voce={link} />
 
                     })}
                 </ul>
             </div>
             <div className={styles.boxed}>
                 <div className={`${styles.dflex} ${styles.foot02}`}>
+
                     {secondFooter.map(category => {
-                        return <div className={styles.column}>
-                            <h3>{category.title}</h3>
-                            <ul>
-                                {category.links.map(link => {
-                                    return <li className={styles.li02} key={link.id}><a href={link.href}>{link.name}</a></li>
-                                })}
-                            </ul>
-                        </div>
+
+                        return <FooterList02 categoria={category} />
+
                     })}
+
                 </div>
             </div>
             <div className={styles.foot03}>

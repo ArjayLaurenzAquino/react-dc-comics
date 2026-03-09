@@ -1,6 +1,6 @@
 import styles from "./Header.module.css";
 import links from "../object/navLinks"
-
+import HeaderNav from "../components/HeaderNav"
 
 function Header() {
 
@@ -14,8 +14,9 @@ function Header() {
                     <ul>
 
                         {links.map(link => {
-                            let btnactive = link.active ? styles.active : ""
-                            return <li><a href={link.href} key={link.id} className={btnactive} >{link.name}</a></li>
+
+                            return <HeaderNav voce={link} />
+
                         })}
                     </ul>
                 </nav>

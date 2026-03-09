@@ -15,21 +15,13 @@ footer {
     display: flex;
 }
 
-.li01 img {
-    height: 50px;
-    padding-right: 1rem;
-}
+
 
 .foot01 {
     background-color: rgb(20, 129, 255);
 }
 
-.li01 a {
-    display: flex;
-    align-items: center;
-    color: white;
-    text-decoration: none;
-}
+
 
 .footlist01 {
     padding: 2rem;
@@ -47,17 +39,7 @@ footer {
     gap: 30px;
 }
 
-.li02 a {
-    display: flex;
-    align-items: center;
-    color: rgb(137, 145, 151);
-    text-decoration: none;
 
-}
-
-.column h3 {
-    padding: 1rem 0 1rem 0;
-}
 
 .foot03 {
 
@@ -82,10 +64,4 @@ footer {
     border: solid;
 
     border-color: rgb(20, 129, 255);
-}
-
-
-
-.foot02 h3 {
-    color: white;
 }

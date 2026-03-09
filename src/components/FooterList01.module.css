@@ -1,0 +1,11 @@
+.li01 a {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+}
+
+.li01 img {
+    height: 50px;
+    padding-right: 1rem;
+}

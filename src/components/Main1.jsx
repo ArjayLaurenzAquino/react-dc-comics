@@ -1,5 +1,5 @@
 import styles from "./Main1.module.css";
-import comics from "../comics";
+import comics from "../object/comics";
 
 function Main1() {
 

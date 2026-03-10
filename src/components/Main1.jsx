@@ -1,5 +1,6 @@
 import styles from "./Main1.module.css";
 import comics from "../object/comics";
+import Main1Comics from "./Main1Comics";
 
 function Main1() {
 
@@ -11,14 +12,8 @@ function Main1() {
                         <ul className={`${styles.dflex} ${styles.columns}`}>
                             {comics.map(comic => {
 
-                                let imgsize = comic.img_size_standard ? "" : styles.imgSize
-                                return <li className={`${styles.comicBox}`}>
-                                    <div>
+                                return <Main1Comics fumetto={comic} />
 
-                                        <img className={imgsize} src={comic.thumb} alt="" />
-                                        <h4>{comic.title}</h4>
-                                    </div>
-                                </li>
                             })}
                         </ul>
                     </div>

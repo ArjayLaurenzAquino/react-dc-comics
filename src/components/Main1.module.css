@@ -19,17 +19,8 @@ main {
 
 }
 
-.comicBox {
-    width: calc((100% - 50px) / 6);
-    padding: 30px;
-    height: 400px;
-}
 
-.comicBox img {
-    width: 100%;
-    height: 100%;
 
-}
 
 .bgc {
     background-color: black;
@@ -37,8 +28,4 @@ main {
 
 .columns {
     padding: 5rem 0 5rem 0;
-}
-
-.imgSize {
-    object-fit: cover;
 }

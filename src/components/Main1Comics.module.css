@@ -1,0 +1,15 @@
+.imgSize {
+    object-fit: cover;
+}
+
+.comicBox {
+    width: calc((100% - 50px) / 6);
+    padding: 30px;
+    height: 400px;
+}
+
+.comicBox img {
+    width: 200px;
+    height: 325px;
+
+}
